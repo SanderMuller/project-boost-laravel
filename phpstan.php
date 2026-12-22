@@ -4,7 +4,11 @@ use SanderMuller\PhpstanPreset\Preset;
 
 return Preset::package()
     ->withParameters([
-        'type_perfect' => ['narrow_param' => false, 'narrow_return' => false, 'null_over_false' => false],
+        'type_perfect' => [
+            'narrow_param' => false,
+            'narrow_return' => false,
+            'null_over_false' => false,
+        ],
     ])
     // This package's OWN @internal classes (the Discovery readers/gate/
     // manifest/resolver, BoostWrapper, …) are legitimately exercised by its
