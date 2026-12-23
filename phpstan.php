@@ -5,7 +5,6 @@ use SanderMuller\PhpstanPreset\Preset;
 return Preset::package()
     ->withParameters([
         'type_perfect' => [
-            'narrow_param' => false,
             'narrow_return' => false,
             'null_over_false' => false,
         ],
