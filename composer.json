@@ -39,7 +39,7 @@
         "rector/rector": "^2.9",
         "sandermuller/boost-skills": "^2.33",
         "sandermuller/package-boost-laravel": "^1.1",
-        "sandermuller/phpstan-preset": "^2.4.1",
+        "sandermuller/phpstan-preset": "^2.4.6",
         "symplify/phpstan-extensions": "^12.0"
     },
     "autoload": {
